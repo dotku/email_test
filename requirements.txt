@@ -1,0 +1,12 @@
+# Email testing dependencies
+
+# External dependencies
+python-dotenv>=1.0.0
+
+# Standard library modules (no installation required):
+# - smtplib (SMTP client)
+# - imaplib (IMAP client) 
+# - email (email message handling)
+# - ssl (secure connections)
+# - logging (logging functionality)
+# - os (environment variables)
