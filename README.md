@@ -1,4 +1,4 @@
-# Zoho Mail SMTP/IMAP Test System
+# Mail SMTP/IMAP Test System
 
 A Python-based email testing utility for Zoho Mail that provides SMTP sending and IMAP reading capabilities.
 
@@ -15,12 +15,12 @@ A Python-based email testing utility for Zoho Mail that provides SMTP sending an
 
 Based on the latest test run:
 
-| Feature | Status | Notes |
-|---------|--------|-------|
-| SMTP Connection | ✅ **PASSED** | Successfully connected to smtp.zoho.com:587 |
-| SMTP Send Email | ✅ **PASSED** | Test email sent successfully |
-| IMAP Connection | ❌ **FAILED** | IMAP not enabled for account |
-| IMAP Read Emails | ❌ **FAILED** | Requires IMAP to be enabled |
+| Feature          | Status        | Notes                                       |
+| ---------------- | ------------- | ------------------------------------------- |
+| SMTP Connection  | ✅ **PASSED** | Successfully connected to smtp.zoho.com:587 |
+| SMTP Send Email  | ✅ **PASSED** | Test email sent successfully                |
+| IMAP Connection  | ✅ **PASSED** | Successfully connected to imap.zoho.com:993 |
+| IMAP Read Emails | ✅ **PASSED** | Can read emails from mailbox               |
 
 ## Requirements
 
@@ -114,7 +114,7 @@ email_system/
 
 - `test_smtp_connection()` - Tests SMTP server connectivity
 - `send_test_email()` - Sends a test email via SMTP
-- `test_imap_connection()` - Tests IMAP server connectivity  
+- `test_imap_connection()` - Tests IMAP server connectivity
 - `read_recent_emails()` - Reads recent emails from mailbox
 - `run_full_test()` - Executes complete test suite
 
@@ -157,10 +157,12 @@ Overall Status: ✗ SOME TESTS FAILED
 ### Common Issues
 
 1. **IMAP Connection Failed**
+
    - Enable IMAP access in Zoho Mail settings
    - Contact administrator for permission
 
 2. **SMTP Authentication Failed**
+
    - Verify email address and password
    - Check if account is locked or suspended
 
